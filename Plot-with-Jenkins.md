@@ -1,9 +1,12 @@
 ## Jenkins
+
+### Required Plugins
+
 + [Git Plugin - Jenkins - Jenkins Wiki](https://wiki.jenkins-ci.org/display/JENKINS/Git+Plugin)
 + [NodeJS Plugin - Jenkins - Jenkins Wiki](https://wiki.jenkins-ci.org/display/JENKINS/NodeJS+Plugin)
 + [Plot Plugin - Jenkins - Jenkins Wiki](https://wiki.jenkins-ci.org/display/JENKINS/Plot+Plugin)
 
-### Configure System
+### Jenkins Configure System
 
 ![](http://i.imgur.com/IZU8NqV.png)
 
@@ -25,7 +28,7 @@ stylestats path/to/stylesheet.css -e csv -c path/to/.stylestatsrc > stats.csv
 
 ![](http://i.imgur.com/Ev1FN6g.png)
 
-### Plot Result
+## Plot Result
 
 ### File Size
 ![1c0cwgo.png (750×450)](http://i.imgur.com/1c0cwgo.png)
