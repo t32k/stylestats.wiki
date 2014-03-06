@@ -13,7 +13,8 @@
 ### Build
 
 ![](http://i.imgur.com/KiggC6u.png)
-```shell
+
+```sh
 stylestats path/to/stylesheet.css -e csv -c path/to/.stylestatsrc > stats.csv
 ```
 
