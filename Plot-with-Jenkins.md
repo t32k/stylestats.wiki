@@ -8,9 +8,14 @@
 
 ### Jenkins Configure System
 
+Install `stylestats`, global or local. This is global install.
+
 ![](http://i.imgur.com/IZU8NqV.png)
 
+
 ### Build
+
+You must output to `csv` file. 
 
 ![](http://i.imgur.com/KiggC6u.png)
 
@@ -25,11 +30,13 @@ stylestats path/to/stylesheet.css -e csv -c path/to/.stylestatsrc > stats.csv
 
 ## GitHub
 
-### Web Service Hook
+Optional, You configure Web Service Hook if you use GitHub.
 
 ![](http://i.imgur.com/Ev1FN6g.png)
 
 ## Plot Result
+
+Example reports:
 
 ### File Size
 ![1c0cwgo.png (750×450)](http://i.imgur.com/1c0cwgo.png)
