@@ -20,7 +20,7 @@ You must output to `csv` file.
 ![](http://i.imgur.com/KiggC6u.png)
 
 ```sh
-stylestats path/to/stylesheet.css -e csv -c path/to/.stylestatsrc > stats.csv
+stylestats path/to/stylesheet.css -t csv -c path/to/.stylestatsrc > stats.csv
 ```
 
 ### Post-build
