@@ -1,6 +1,22 @@
 
-![](http://i.imgur.com/zolDLVa.png?1)
+## moniteur
+
+Monitor your asset size over time, in your browser, or using the provided HTTP API.
+
++ [kaelig/moniteur](https://github.com/kaelig/moniteur)
 
 ```shell
 npm install -g moniteur
 ```
+
+## Heroku
+
+You need a redis add-on. I recommend Redis Cloud.
+
++ [Redis Cloud | Add-ons | Heroku](https://addons.heroku.com/rediscloud)
+
+![](http://i.imgur.com/zolDLVa.png?1)
+
++ [t32k/monitoroom](https://github.com/t32k/monitoroom)
+
+
