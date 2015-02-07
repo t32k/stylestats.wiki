@@ -9,14 +9,14 @@ Monitor your asset size over time, in your browser, or using the provided HTTP A
 npm install -g moniteur
 ```
 
-## Heroku
+## Deploy to Heroku
 
 You need a redis add-on. I recommend Redis Cloud.
 
 + [Redis Cloud | Add-ons | Heroku](https://addons.heroku.com/rediscloud)
 
-
 ```shell
+heroku create
 heroku addons:add rediscloud
 heroku config:set DB_URL=redis://rediscloud:XXXX@pub-redis-XXXX.us-east-X-X.X.ec2.garantiadata.com:13714
 ```
