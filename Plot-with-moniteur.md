@@ -15,7 +15,7 @@ You need a redis add-on. I recommend Redis Cloud.
 
 + [Redis Cloud | Add-ons | Heroku](https://addons.heroku.com/rediscloud)
 
-![](http://i.imgur.com/zolDLVa.png?1)
+[![](http://i.imgur.com/zolDLVa.png?1)](https://monitoroom.herokuapp.com/)
 
 + [t32k/monitoroom](https://github.com/t32k/monitoroom)
 
