@@ -15,6 +15,12 @@ You need a redis add-on. I recommend Redis Cloud.
 
 + [Redis Cloud | Add-ons | Heroku](https://addons.heroku.com/rediscloud)
 
+
+```shell
+heroku addons:add rediscloud
+heroku config:set DB_URL=redis://rediscloud:XXXX@pub-redis-XXXX.us-east-X-X.X.ec2.garantiadata.com:13714
+```
+
 [![](http://i.imgur.com/zolDLVa.png?1)](https://monitoroom.herokuapp.com/)
 
 + [t32k/monitoroom](https://github.com/t32k/monitoroom)
