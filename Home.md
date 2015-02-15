@@ -1,3 +1,6 @@
+## Test specs
+
++ [Test specs](https://github.com/t32k/stylestats/wiki/Test-Specs)
 
 ## Plotting
 + [Plot with Jenkins](https://github.com/t32k/stylestats/wiki/Plot-with-Jenkins)
