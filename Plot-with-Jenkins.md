@@ -20,7 +20,7 @@ You must output to `csv` file.
 __Execute shell__ command.
 
 ```sh
-stylestats path/to/stylesheet.css -t csv -c path/to/.stylestatsrc > stats.csv
+stylestats path/to/stylesheet.css -f csv -c path/to/.stylestatsrc > stats.csv
 ```
 
 ### Post-build
