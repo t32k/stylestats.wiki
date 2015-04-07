@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/YD18HVi.png)
 
-GAER allows you to store your data object and monitor the data history using [Measurement Protocol](https://developers.google.com/analytics/devguides/collection/protocol/v1/devguide). 
+[GAER](https://github.com/t32k/gaer) allows you to store your data object and monitor the data history using [Measurement Protocol](https://developers.google.com/analytics/devguides/collection/protocol/v1/devguide). 
 
 ```shell
 $ gaer -t UA-xxxxx-xx -r reportName path/to/data.json
@@ -13,8 +13,6 @@ $ gaer -t UA-xxxxx-xx -r reportName path/to/data.json
 ```shell
 npm install -g gaer
 ```
-+ [t32k/gaer](https://github.com/t32k/gaer)
-
 
 ## Integrate
 
